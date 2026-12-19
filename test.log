@@ -1,156 +1,163 @@
-2026-12-19 17:54:26,420 - INFO - ============================================================
-2026-12-19 17:54:26,420 - INFO - Clash/V2Ray 节点深度清洗聚合测速工具 v3.5 (极速漏斗版)
-2026-12-19 17:54:26,420 - INFO - 流程: 深度清洗 → 300并发Socket探活 → Mihomo全协议初筛 → 真连接两轮深测 → Scholar验证
-2026-12-19 17:54:26,420 - INFO - ============================================================
-2026-12-19 17:54:26,420 - INFO - 正在检测本机公网 IP 与网络环境...
-2026-12-19 17:54:26,466 - INFO - ✓ 已记录本机公网 IP: 20.40.237.17 (测速时将强制比对出口 IP，严防直连穿透)
-2026-12-19 17:54:26,543 - WARNING - 提示：当前运行环境在海外 (如 GitHub Actions)，已开启防直连泄漏与真实载荷验证。
-2026-12-19 17:54:26,544 - INFO - 读取到 103 个订阅源，正在并发抓取...
-2026-12-19 17:54:26,672 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/vveg26/chro]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vveg26/chromego_merge/main/sub/merged_proxies.yaml
-2026-12-19 17:54:26,678 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/snakem982/p]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta.yaml
-2026-12-19 17:54:26,683 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/Barabama/Fr]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/ndnode.yaml
-2026-12-19 17:54:26,686 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/rxsweet/pro]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/rxsweet/proxies/main/sub/free.yaml
-2026-12-19 17:54:26,687 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/MrMohebi/xr]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/MrMohebi/xray-proxy-grabber-telegram/master/collected-proxies/clash-meta/all.yaml
-2026-12-19 17:54:26,688 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/aiboboxx/cl]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/aiboboxx/clashfree/main/clash.yml
-2026-12-19 17:54:26,689 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/rxsweet/pro]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/rxsweet/proxies/main/sub/sources/dynamicAll.yaml
-2026-12-19 17:54:26,693 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/Barabama/Fr]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/v2rayshare.yaml
-2026-12-19 17:54:26,695 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/Barabama/Fr]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/wenode.yaml
-2026-12-19 17:54:26,696 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/Barabama/Fr]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/yudou66.yaml
-2026-12-19 17:54:26,697 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/Barabama/Fr]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodefree.yaml
-2026-12-19 17:54:26,700 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/rxsweet/pro]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/rxsweet/proxies/main/sub/rx.yaml
-2026-12-19 17:54:26,787 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/yebekhe/Tel]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/yebekhe/TelegramV2rayCollector/main/sub/normal/tuic
-2026-12-19 17:54:26,788 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/barry-far/V]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/barry-far/V2ray-Configs/main/All_Configs_Sub.txt
-2026-12-19 17:54:26,793 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/barry-far/V]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/barry-far/V2ray-Configs/main/Splitted-By-Protocol/ss.txt
-2026-12-19 17:54:26,798 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/barry-far/V]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/barry-far/V2ray-Configs/main/Splitted-By-Protocol/vless.txt
-2026-12-19 17:54:26,805 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/Leon406/Sub]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/all4
-2026-12-19 17:54:26,808 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/yebekhe/Tel]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/yebekhe/TelegramV2rayCollector/main/sub/normal/hysteria2
-2026-12-19 17:54:26,810 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/barry-far/V]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/barry-far/V2ray-Configs/main/Splitted-By-Protocol/vmess.txt
-2026-12-19 17:54:26,811 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/yebekhe/Tel]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/yebekhe/TelegramV2rayCollector/main/sub/normal/reality
-2026-12-19 17:54:26,812 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/barry-far/V]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/barry-far/V2ray-Configs/main/Splitted-By-Protocol/hysteria2.txt
-2026-12-19 17:54:26,820 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/barry-far/V]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/barry-far/V2ray-Configs/main/Splitted-By-Protocol/trojan.txt
-2026-12-19 17:54:26,822 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/yebekhe/Tel]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/yebekhe/TelegramV2rayCollector/main/sub/normal/vless
-2026-12-19 17:54:26,825 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/yebekhe/Tel]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/yebekhe/TelegramV2rayCollector/main/sub/normal/vmess
-2026-12-19 17:54:26,827 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/yebekhe/Tel]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/yebekhe/TelegramV2rayCollector/main/sub/normal/donated
-2026-12-19 17:54:26,852 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/MatinGhanba]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/hy2.txt
-2026-12-19 17:54:26,877 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/aiboboxx/v2]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/aiboboxx/v2rayfree/main/v2
-2026-12-19 17:54:26,880 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/MrMohebi/xr]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/MrMohebi/xray-proxy-grabber-telegram/master/collected-proxies/row-url/all.txt
-2026-12-19 17:54:26,883 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/MrMohebi/xr]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/MrMohebi/xray-proxy-grabber-telegram/master/collected-proxies/row-url/actives.txt
-2026-12-19 17:54:26,924 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/snakem982/p]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/snakem982/proxypool/main/nodelist.txt
-2026-12-19 17:54:26,943 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/snakem982/p]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray.txt
-2026-12-19 17:54:27,029 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/gfpcom/free]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/list/vmess.txt
-2026-12-19 17:54:27,032 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/gfpcom/free]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/list/vless.txt
-2026-12-19 17:54:27,048 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/gfpcom/free]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/list/ss.txt
-2026-12-19 17:54:27,052 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/gfpcom/free]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/list/trojan.txt
-2026-12-19 17:54:27,144 - ERROR - 获取订阅失败 [https://github.com/Delta-Kronecker/V2ray-Conf]: 404 Client Error: Not Found for url: https://github.com/Delta-Kronecker/V2ray-Config/raw/refs/heads/main/config/all_configs.txt
-2026-12-19 17:54:27,180 - ERROR - 获取订阅失败 [https://sub.pmsub.me/base64]: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-2026-12-19 17:54:27,192 - ERROR - 获取订阅失败 [https://sub.pmsub.me/clash.yaml]: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-2026-12-19 17:54:27,523 - INFO -   └─ 解析到 301 个有效节点 (https://raw.githubusercontent.com/Misaka-blog/chro...)
-2026-12-19 17:54:27,742 - INFO -   └─ 解析到 119 个有效节点 (https://raw.githubusercontent.com/NiREvil/vless/ma...)
-2026-12-19 17:54:28,022 - INFO -   └─ 解析到 126 个有效节点 (https://raw.githubusercontent.com/chengaopan/AutoM...)
-2026-12-19 17:54:28,266 - INFO -   └─ 解析到 18 个有效节点 (https://raw.githubusercontent.com/zhlx2835/freefq/...)
-2026-12-19 17:54:29,364 - INFO -   └─ 解析到 2304 个有效节点 (https://raw.githubusercontent.com/anaer/Sub/main/c...)
-2026-12-19 17:54:29,778 - INFO -   └─ 解析到 14 个有效节点 (https://raw.githubusercontent.com/ripaojiedian/fre...)
-2026-12-19 17:54:29,784 - INFO -   └─ 解析到 3 个有效节点 (https://raw.githubusercontent.com/shaoyouvip/free/...)
-2026-12-19 17:54:30,092 - INFO -   └─ 解析到 5 个有效节点 (https://raw.githubusercontent.com/PuddinCat/BestCl...)
-2026-12-19 17:54:30,118 - INFO -   └─ 解析到 14 个有效节点 (https://raw.githubusercontent.com/ermaozi01/free_c...)
-2026-12-19 17:54:32,405 - INFO -   └─ 解析到 2417 个有效节点 (https://raw.githubusercontent.com/Barabama/FreeNod...)
-2026-12-19 17:54:32,832 - INFO -   └─ 解析到 26 个有效节点 (https://raw.githubusercontent.com/ermaozi/get_subs...)
-2026-12-19 17:54:33,101 - INFO -   └─ 解析到 21 个有效节点 (https://raw.githubusercontent.com/snakem982/proxyp...)
-2026-12-19 17:54:33,396 - INFO -   └─ 解析到 10 个有效节点 (https://raw.githubusercontent.com/Barabama/FreeNod...)
-2026-12-19 17:54:33,858 - INFO -   └─ 解析到 43 个有效节点 (https://raw.githubusercontent.com/Ruk1ng001/freeSu...)
-2026-12-19 17:54:33,910 - INFO -   └─ 解析到 106 个有效节点 (https://raw.githubusercontent.com/Shayanthn/V2ray-...)
-2026-12-19 17:54:34,090 - INFO -   └─ 解析到 179 个有效节点 (https://raw.githubusercontent.com/ts-sf/fly/main/c...)
-2026-12-19 17:54:34,091 - INFO -   └─ 解析到 9 个有效节点 (https://raw.githubusercontent.com/Leon406/SubCrawl...)
-2026-12-19 17:54:34,103 - INFO -   └─ 解析到 147 个有效节点 (https://raw.githubusercontent.com/MatinGhanbari/v2...)
-2026-12-19 17:54:34,116 - INFO -   └─ 解析到 102 个有效节点 (https://raw.githubusercontent.com/MatinGhanbari/v2...)
-2026-12-19 17:54:34,117 - INFO -   └─ 解析到 2 个有效节点 (https://raw.githubusercontent.com/MhdiTaheri/V2ray...)
-2026-12-19 17:54:34,146 - INFO -   └─ 解析到 466 个有效节点 (https://raw.githubusercontent.com/MhdiTaheri/V2ray...)
-2026-12-19 17:54:34,526 - INFO -   └─ 解析到 2042 个有效节点 (https://raw.githubusercontent.com/MatinGhanbari/v2...)
-2026-12-19 17:54:34,531 - INFO -   └─ 解析到 8 个有效节点 (https://raw.githubusercontent.com/freefq/free/mast...)
-2026-12-19 17:54:34,564 - INFO -   └─ 解析到 227 个有效节点 (https://raw.githubusercontent.com/Leon406/SubCrawl...)
-2026-12-19 17:54:34,596 - INFO -   └─ 解析到 10 个有效节点 (https://raw.githubusercontent.com/chengaopan/AutoM...)
-2026-12-19 17:54:36,526 - INFO -   └─ 解析到 18256 个有效节点 (https://raw.githubusercontent.com/Leon406/SubCrawl...)
-2026-12-19 17:54:36,553 - INFO -   └─ 解析到 12 个有效节点 (https://raw.githubusercontent.com/Surfboardv2ray/T...)
-2026-12-19 17:54:36,564 - INFO -   └─ 解析到 88 个有效节点 (https://raw.githubusercontent.com/resasanian/Mirza...)
-2026-12-19 17:54:37,984 - INFO -   └─ 解析到 7422 个有效节点 (https://raw.githubusercontent.com/mheidari98/.prox...)
-2026-12-19 17:54:38,045 - INFO -   └─ 解析到 14 个有效节点 (https://raw.githubusercontent.com/ts-sf/fly/main/v...)
-2026-12-19 17:54:38,055 - INFO -   └─ 解析到 12 个有效节点 (https://raw.githubusercontent.com/zhlx2835/freefq/...)
-2026-12-19 17:54:38,055 - INFO -   └─ 解析到 2 个有效节点 (https://raw.githubusercontent.com/dream4network/te...)
-2026-12-19 17:54:38,337 - INFO -   └─ 解析到 2163 个有效节点 (https://raw.githubusercontent.com/mahdibland/V2Ray...)
-2026-12-19 17:54:40,547 - INFO -   └─ 解析到 2643 个有效节点 (https://raw.githubusercontent.com/0xRadikal/Free-v...)
-2026-12-19 17:54:40,547 - INFO - 订阅抓取合并完成: 共提取到 39331 个标准化节点
-2026-12-19 17:54:40,549 - INFO - 
+2026-12-20 03:39:39,404 - INFO - ============================================================
+2026-12-20 03:39:39,404 - INFO - Clash/V2Ray 节点深度清洗聚合测速工具 v3.5 (极速漏斗版)
+2026-12-20 03:39:39,404 - INFO - 流程: 深度清洗 → 300并发Socket探活 → Mihomo全协议初筛 → 真连接两轮深测 → Scholar验证
+2026-12-20 03:39:39,404 - INFO - ============================================================
+2026-12-20 03:39:39,404 - INFO - 正在检测本机公网 IP 与网络环境...
+2026-12-20 03:39:39,458 - INFO - ✓ 已记录本机公网 IP: 20.221.79.237 (测速时将强制比对出口 IP，严防直连穿透)
+2026-12-20 03:39:39,514 - WARNING - 提示：当前运行环境在海外 (如 GitHub Actions)，已开启防直连泄漏与真实载荷验证。
+2026-12-20 03:39:39,515 - INFO - 读取到 103 个订阅源，正在并发抓取...
+2026-12-20 03:39:39,620 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/vveg26/chro]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vveg26/chromego_merge/main/sub/merged_proxies.yaml
+2026-12-20 03:39:39,631 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/Barabama/Fr]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/wenode.yaml
+2026-12-20 03:39:39,634 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/snakem982/p]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta.yaml
+2026-12-20 03:39:39,648 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/Barabama/Fr]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/v2rayshare.yaml
+2026-12-20 03:39:39,655 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/rxsweet/pro]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/rxsweet/proxies/main/sub/sources/dynamicAll.yaml
+2026-12-20 03:39:39,657 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/Barabama/Fr]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/yudou66.yaml
+2026-12-20 03:39:39,664 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/rxsweet/pro]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/rxsweet/proxies/main/sub/rx.yaml
+2026-12-20 03:39:39,666 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/Barabama/Fr]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodefree.yaml
+2026-12-20 03:39:39,677 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/rxsweet/pro]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/rxsweet/proxies/main/sub/free.yaml
+2026-12-20 03:39:39,680 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/aiboboxx/cl]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/aiboboxx/clashfree/main/clash.yml
+2026-12-20 03:39:39,688 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/Barabama/Fr]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/ndnode.yaml
+2026-12-20 03:39:39,692 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/MrMohebi/xr]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/MrMohebi/xray-proxy-grabber-telegram/master/collected-proxies/clash-meta/all.yaml
+2026-12-20 03:39:39,743 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/Leon406/Sub]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/all4
+2026-12-20 03:39:39,743 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/barry-far/V]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/barry-far/V2ray-Configs/main/Splitted-By-Protocol/hysteria2.txt
+2026-12-20 03:39:39,753 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/barry-far/V]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/barry-far/V2ray-Configs/main/All_Configs_Sub.txt
+2026-12-20 03:39:39,763 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/barry-far/V]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/barry-far/V2ray-Configs/main/Splitted-By-Protocol/vless.txt
+2026-12-20 03:39:39,770 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/yebekhe/Tel]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/yebekhe/TelegramV2rayCollector/main/sub/normal/reality
+2026-12-20 03:39:39,779 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/barry-far/V]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/barry-far/V2ray-Configs/main/Splitted-By-Protocol/ss.txt
+2026-12-20 03:39:39,789 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/barry-far/V]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/barry-far/V2ray-Configs/main/Splitted-By-Protocol/vmess.txt
+2026-12-20 03:39:39,805 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/yebekhe/Tel]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/yebekhe/TelegramV2rayCollector/main/sub/normal/hysteria2
+2026-12-20 03:39:39,807 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/barry-far/V]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/barry-far/V2ray-Configs/main/Splitted-By-Protocol/trojan.txt
+2026-12-20 03:39:39,808 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/yebekhe/Tel]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/yebekhe/TelegramV2rayCollector/main/sub/normal/vless
+2026-12-20 03:39:39,818 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/yebekhe/Tel]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/yebekhe/TelegramV2rayCollector/main/sub/normal/tuic
+2026-12-20 03:39:39,822 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/yebekhe/Tel]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/yebekhe/TelegramV2rayCollector/main/sub/normal/vmess
+2026-12-20 03:39:39,828 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/yebekhe/Tel]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/yebekhe/TelegramV2rayCollector/main/sub/normal/donated
+2026-12-20 03:39:39,851 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/MatinGhanba]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/filtered/subs/hy2.txt
+2026-12-20 03:39:39,863 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/MrMohebi/xr]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/MrMohebi/xray-proxy-grabber-telegram/master/collected-proxies/row-url/all.txt
+2026-12-20 03:39:39,863 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/MrMohebi/xr]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/MrMohebi/xray-proxy-grabber-telegram/master/collected-proxies/row-url/actives.txt
+2026-12-20 03:39:39,916 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/aiboboxx/v2]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/aiboboxx/v2rayfree/main/v2
+2026-12-20 03:39:39,934 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/snakem982/p]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray.txt
+2026-12-20 03:39:39,956 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/snakem982/p]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/snakem982/proxypool/main/nodelist.txt
+2026-12-20 03:39:39,990 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/gfpcom/free]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/list/vless.txt
+2026-12-20 03:39:40,011 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/gfpcom/free]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/list/vmess.txt
+2026-12-20 03:39:40,032 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/gfpcom/free]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/list/ss.txt
+2026-12-20 03:39:40,043 - ERROR - 获取订阅失败 [https://raw.githubusercontent.com/gfpcom/free]: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/list/trojan.txt
+2026-12-20 03:39:40,223 - ERROR - 获取订阅失败 [https://github.com/Delta-Kronecker/V2ray-Conf]: 404 Client Error: Not Found for url: https://github.com/Delta-Kronecker/V2ray-Config/raw/refs/heads/main/config/all_configs.txt
+2026-12-20 03:39:40,242 - ERROR - 获取订阅失败 [https://sub.pmsub.me/base64]: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-20 03:39:40,243 - ERROR - 获取订阅失败 [https://sub.pmsub.me/clash.yaml]: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-20 03:39:40,465 - INFO -   └─ 解析到 309 个有效节点 (https://raw.githubusercontent.com/Misaka-blog/chro...)
+2026-12-20 03:39:40,834 - INFO -   └─ 解析到 81 个有效节点 (https://raw.githubusercontent.com/chengaopan/AutoM...)
+2026-12-20 03:39:41,193 - INFO -   └─ 解析到 1 个有效节点 (https://raw.githubusercontent.com/peasoft/NoMoreWa...)
+2026-12-20 03:39:42,145 - INFO -   └─ 解析到 1716 个有效节点 (https://raw.githubusercontent.com/anaer/Sub/main/c...)
+2026-12-20 03:39:42,263 - INFO -   └─ 解析到 14 个有效节点 (https://raw.githubusercontent.com/ripaojiedian/fre...)
+2026-12-20 03:39:42,645 - INFO -   └─ 解析到 4 个有效节点 (https://raw.githubusercontent.com/PuddinCat/BestCl...)
+2026-12-20 03:39:42,692 - INFO -   └─ 解析到 58 个有效节点 (https://raw.githubusercontent.com/shaoyouvip/free/...)
+2026-12-20 03:39:43,007 - INFO -   └─ 解析到 16 个有效节点 (https://raw.githubusercontent.com/snakem982/proxyp...)
+2026-12-20 03:39:43,034 - INFO -   └─ 解析到 14 个有效节点 (https://raw.githubusercontent.com/ermaozi01/free_c...)
+2026-12-20 03:39:43,586 - INFO -   └─ 解析到 40 个有效节点 (https://raw.githubusercontent.com/ermaozi/get_subs...)
+2026-12-20 03:39:44,268 - INFO -   └─ 解析到 553 个有效节点 (https://raw.githubusercontent.com/Barabama/FreeNod...)
+2026-12-20 03:39:44,334 - INFO -   └─ 解析到 111 个有效节点 (https://raw.githubusercontent.com/Shayanthn/V2ray-...)
+2026-12-20 03:39:44,606 - INFO -   └─ 解析到 70 个有效节点 (https://raw.githubusercontent.com/Ruk1ng001/freeSu...)
+2026-12-20 03:39:44,820 - INFO -   └─ 解析到 188 个有效节点 (https://raw.githubusercontent.com/ts-sf/fly/main/c...)
+2026-12-20 03:39:45,114 - INFO -   └─ 解析到 18 个有效节点 (https://raw.githubusercontent.com/zhlx2835/freefq/...)
+2026-12-20 03:39:45,116 - INFO -   └─ 解析到 7 个有效节点 (https://raw.githubusercontent.com/Leon406/SubCrawl...)
+2026-12-20 03:39:45,132 - INFO -   └─ 解析到 92 个有效节点 (https://raw.githubusercontent.com/MatinGhanbari/v2...)
+2026-12-20 03:39:45,371 - INFO -   └─ 解析到 123 个有效节点 (https://raw.githubusercontent.com/NiREvil/vless/ma...)
+2026-12-20 03:39:45,414 - INFO -   └─ 解析到 240 个有效节点 (https://raw.githubusercontent.com/Leon406/SubCrawl...)
+2026-12-20 03:39:45,414 - INFO -   └─ 解析到 2 个有效节点 (https://raw.githubusercontent.com/MhdiTaheri/V2ray...)
+2026-12-20 03:39:45,429 - INFO -   └─ 解析到 144 个有效节点 (https://raw.githubusercontent.com/MatinGhanbari/v2...)
+2026-12-20 03:39:47,907 - INFO -   └─ 解析到 1856 个有效节点 (https://raw.githubusercontent.com/Barabama/FreeNod...)
+2026-12-20 03:39:47,937 - INFO -   └─ 解析到 361 个有效节点 (https://raw.githubusercontent.com/MhdiTaheri/V2ray...)
+2026-12-20 03:39:47,968 - INFO -   └─ 解析到 18 个有效节点 (https://raw.githubusercontent.com/chengaopan/AutoM...)
+2026-12-20 03:39:47,992 - INFO -   └─ 解析到 17 个有效节点 (https://raw.githubusercontent.com/MhdiTaheri/V2ray...)
+2026-12-20 03:39:47,994 - INFO -   └─ 解析到 8 个有效节点 (https://raw.githubusercontent.com/freefq/free/mast...)
+2026-12-20 03:39:48,052 - INFO -   └─ 解析到 2 个有效节点 (https://raw.githubusercontent.com/peasoft/NoMoreWa...)
+2026-12-20 03:39:48,073 - INFO -   └─ 解析到 103 个有效节点 (https://raw.githubusercontent.com/resasanian/Mirza...)
+2026-12-20 03:39:48,114 - INFO -   └─ 解析到 117 个有效节点 (https://raw.githubusercontent.com/MhdiTaheri/V2ray...)
+2026-12-20 03:39:48,526 - INFO -   └─ 解析到 2167 个有效节点 (https://raw.githubusercontent.com/MatinGhanbari/v2...)
+2026-12-20 03:39:51,113 - INFO -   └─ 解析到 18502 个有效节点 (https://raw.githubusercontent.com/Leon406/SubCrawl...)
+2026-12-20 03:39:51,171 - INFO -   └─ 解析到 58 个有效节点 (https://raw.githubusercontent.com/free18/v2ray/mai...)
+2026-12-20 03:39:51,210 - INFO -   └─ 解析到 14 个有效节点 (https://raw.githubusercontent.com/zhlx2835/freefq/...)
+2026-12-20 03:39:51,213 - INFO -   └─ 解析到 12 个有效节点 (https://raw.githubusercontent.com/Surfboardv2ray/T...)
+2026-12-20 03:39:51,214 - INFO -   └─ 解析到 2 个有效节点 (https://raw.githubusercontent.com/dream4network/te...)
+2026-12-20 03:39:51,259 - INFO -   └─ 解析到 38 个有效节点 (https://raw.githubusercontent.com/ts-sf/fly/main/v...)
+2026-12-20 03:39:51,272 - INFO -   └─ 解析到 7 个有效节点 (https://raw.githubusercontent.com/mahdibland/V2Ray...)
+2026-12-20 03:39:52,410 - INFO -   └─ 解析到 5668 个有效节点 (https://raw.githubusercontent.com/0xRadikal/Free-v...)
+2026-12-20 03:39:53,060 - INFO -   └─ 解析到 696 个有效节点 (https://raw.githubusercontent.com/mheidari98/.prox...)
+2026-12-20 03:39:53,579 - INFO -   └─ 解析到 2330 个有效节点 (https://raw.githubusercontent.com/mahdibland/V2Ray...)
+2026-12-20 03:39:54,464 - INFO -   └─ 解析到 2173 个有效节点 (https://raw.githubusercontent.com/mheidari98/.prox...)
+2026-12-20 03:39:56,218 - INFO -   └─ 解析到 1522 个有效节点 (https://raw.githubusercontent.com/mheidari98/.prox...)
+2026-12-20 03:39:56,218 - INFO - 订阅抓取合并完成: 共提取到 39472 个标准化节点
+2026-12-20 03:39:56,222 - INFO - 
 ============================================================
-2026-12-19 17:54:40,549 - INFO - [前置过滤] 开始深度清洗去重 (原始抓取节点总数: 39331)
-2026-12-19 17:54:40,549 - INFO - ============================================================
-2026-12-19 17:54:40,760 - INFO - 1. 广告与非法参数过滤: 剔除 173 个，保留有效节点 39158
-2026-12-19 17:54:40,781 - INFO - 2. 唯一 IP:Port 端点去重: 剔除同端口壳节点 11213 个，剩余 27945
-2026-12-19 17:54:40,815 - INFO - 3. CDN 优选 IP 收敛: 压缩同质化节点 6925 个，保留代表 13624
-2026-12-19 17:54:40,823 - INFO - 4. 单 IP 端口轰炸收敛: 剩余 19082 个节点
-2026-12-19 17:54:40,827 - WARNING - ⚠️ 节点数仍有 19082 个，随机截取 12000 个送入 Socket 极速预筛
-2026-12-19 17:54:40,827 - INFO - ✓ 预处理完成！候选节点数: 12000
-2026-12-19 17:54:40,829 - INFO - 
+2026-12-20 03:39:56,222 - INFO - [前置过滤] 开始深度清洗去重 (原始抓取节点总数: 39472)
+2026-12-20 03:39:56,222 - INFO - ============================================================
+2026-12-20 03:39:56,488 - INFO - 1. 广告与非法参数过滤: 剔除 173 个，保留有效节点 39299
+2026-12-20 03:39:56,504 - INFO - 2. 唯一 IP:Port 端点去重: 剔除同端口壳节点 10608 个，剩余 28691
+2026-12-20 03:39:56,531 - INFO - 3. CDN 优选 IP 收敛: 压缩同质化节点 7220 个，保留代表 13686
+2026-12-20 03:39:56,537 - INFO - 4. 单 IP 端口轰炸收敛: 剩余 19498 个节点
+2026-12-20 03:39:56,542 - WARNING - ⚠️ 节点数仍有 19498 个，随机截取 12000 个送入 Socket 极速预筛
+2026-12-20 03:39:56,542 - INFO - ✓ 预处理完成！候选节点数: 12000
+2026-12-20 03:39:56,543 - INFO - 
 ============================================================
-2026-12-19 17:54:40,829 - INFO - [阶段0.5/3] 极速 Socket 端口连通性预筛 (12000 个节点, 300 并发)
-2026-12-19 17:54:40,830 - INFO - ============================================================
-2026-12-19 17:55:00,674 - INFO - ✓ Socket 预筛完成: 瞬间剔除死节点 2984 个！存活 9016 个，取前 2500 个送入全协议握手
-2026-12-19 17:55:00,687 - INFO - 
+2026-12-20 03:39:56,544 - INFO - [阶段0.5/3] 极速 Socket 端口连通性预筛 (12000 个节点, 300 并发)
+2026-12-20 03:39:56,544 - INFO - ============================================================
+2026-12-20 03:40:17,672 - INFO - ✓ Socket 预筛完成: 瞬间剔除死节点 3292 个！存活 8708 个，取前 2500 个送入全协议握手
+2026-12-20 03:40:17,682 - INFO - 
 ============================================================
-2026-12-19 17:55:00,687 - INFO - [阶段1/3] Mihomo 全协议多进程并发初筛 (2500 个存活端口节点)
-2026-12-19 17:55:00,687 - INFO - ============================================================
-2026-12-19 17:55:13,642 - INFO - ✓ 阶段1完成: 48/2500 节点握手通过，优选前 48 个进入真连接深测
-2026-12-19 17:55:13,642 - INFO - 
+2026-12-20 03:40:17,682 - INFO - [阶段1/3] Mihomo 全协议多进程并发初筛 (2500 个存活端口节点)
+2026-12-20 03:40:17,682 - INFO - ============================================================
+2026-12-20 03:40:30,983 - INFO - ✓ 阶段1完成: 44/2500 节点握手通过，优选前 44 个进入真连接深测
+2026-12-20 03:40:30,984 - INFO - 
 ============================================================
-2026-12-19 17:55:13,642 - INFO - [阶段1.5/3] 真连接严苛测试 第1轮 (48 个节点)
-2026-12-19 17:55:13,643 - INFO -   校验项目: CF出口IP检验 + Google真实正文下载 (强制代理路由，严禁直连与重定向)
-2026-12-19 17:55:13,643 - INFO - ============================================================
-2026-12-19 17:55:51,444 - INFO - ✓ 第1轮完成: 40/48 个节点真实可用
-2026-12-19 17:55:51,444 - INFO - 
+2026-12-20 03:40:30,984 - INFO - [阶段1.5/3] 真连接严苛测试 第1轮 (44 个节点)
+2026-12-20 03:40:30,984 - INFO -   校验项目: CF出口IP检验 + Google真实正文下载 (强制代理路由，严禁直连与重定向)
+2026-12-20 03:40:30,984 - INFO - ============================================================
+2026-12-20 03:41:00,979 - INFO - ✓ 第1轮完成: 42/44 个节点真实可用
+2026-12-20 03:41:00,979 - INFO - 
 ============================================================
-2026-12-19 17:55:51,444 - INFO - [阶段1.7/3] 真连接严苛测试 第2轮 (40 个节点)
-2026-12-19 17:55:51,444 - INFO -   校验项目: Google双源204稳定性复核 (强制代理路由，严禁直连与重定向)
-2026-12-19 17:55:51,445 - INFO - ============================================================
-2026-12-19 17:56:15,668 - INFO - ✓ 第2轮完成: 38/40 个节点真实可用
-2026-12-19 17:56:15,669 - INFO - 生成 Clash 配置: 38 节点 → sub.yaml
-2026-12-19 17:56:15,678 - INFO - ✓ 已写入: sub.yaml
-2026-12-19 17:56:15,678 - INFO - 生成 V2Ray Base64 订阅: 38 节点 → sub_v2ray_base64.txt
-2026-12-19 17:56:15,679 - INFO - ✓ 写入完成: sub_v2ray_base64.txt | 明文: sub_v2ray_base64_plain.txt (38 个节点)
-2026-12-19 17:56:15,679 - INFO - 
+2026-12-20 03:41:00,979 - INFO - [阶段1.7/3] 真连接严苛测试 第2轮 (42 个节点)
+2026-12-20 03:41:00,979 - INFO -   校验项目: Google双源204稳定性复核 (强制代理路由，严禁直连与重定向)
+2026-12-20 03:41:00,979 - INFO - ============================================================
+2026-12-20 03:41:29,325 - INFO - ✓ 第2轮完成: 39/42 个节点真实可用
+2026-12-20 03:41:29,325 - INFO - 生成 Clash 配置: 39 节点 → sub.yaml
+2026-12-20 03:41:29,337 - INFO - ✓ 已写入: sub.yaml
+2026-12-20 03:41:29,338 - INFO - 生成 V2Ray Base64 订阅: 39 节点 → sub_v2ray_base64.txt
+2026-12-20 03:41:29,339 - INFO - ✓ 写入完成: sub_v2ray_base64.txt | 明文: sub_v2ray_base64_plain.txt (39 个节点)
+2026-12-20 03:41:29,339 - INFO - 
 ============================================================
-2026-12-19 17:56:15,679 - INFO - [阶段2/3] Google Scholar 学术访问验证 (38 个节点)
-2026-12-19 17:56:15,679 - INFO - ============================================================
-2026-12-19 17:56:17,917 - INFO - ✓ Scholar免验证通过: 4FreeIran-b6eef6c6c8
-2026-12-19 17:56:18,194 - INFO - ✓ Scholar免验证通过: 4FreeIran-6e105f9a91
-2026-12-19 17:56:18,208 - INFO - ✓ Scholar免验证通过: 4Jadi-268a41ad0c
-2026-12-19 17:56:18,980 - INFO - ✓ Scholar免验证通过: 4Mohsen-153aa9e19d
-2026-12-19 17:56:19,282 - INFO - ✓ Scholar免验证通过: 4Mohsen-30302633ac
-2026-12-19 17:56:19,591 - INFO - ✓ Scholar免验证通过: 4Kian-e948f998a2
-2026-12-19 17:56:20,064 - INFO - ✓ Scholar免验证通过: 4Mohsen-a2975e3fc9
-2026-12-19 17:56:20,856 - INFO - ✓ Scholar免验证通过: 4FreeIran-cf6ac1b20a
-2026-12-19 17:56:21,630 - INFO - ✓ Scholar免验证通过: 4Jadi-c66eb57b8a
-2026-12-19 17:56:22,231 - INFO - ✓ Scholar免验证通过: @VPsave #2
-2026-12-19 17:56:22,521 - INFO - ✓ Scholar免验证通过: @VPsave
-2026-12-19 17:56:23,976 - INFO - ✓ Scholar免验证通过: 4FreeIran-7909020cc8
-2026-12-19 17:56:25,502 - INFO - ✓ Scholar免验证通过: 4Jadi-0325574db8
-2026-12-19 17:56:26,837 - INFO - ✓ Scholar免验证通过: 4FreeIran-07b1c518f7
-2026-12-19 17:56:28,636 - INFO - ✓ Scholar免验证通过: 🇺🇸US_472|216KB/s|B007-260618 [d3c1db64ea89]
-2026-12-19 17:56:32,210 - INFO - ✓ Scholar免验证通过: 4Nika-7f3d4373f5
-2026-12-19 17:56:33,513 - INFO - ✓ Scholar免验证通过: 4Sarina-d5b2e782e3
-2026-12-19 17:56:33,635 - INFO - ✓ Scholar免验证通过: 🇩🇪DE_22|169KB/s|B007-260618 [546439cd353d]
-2026-12-19 17:56:35,110 - INFO - ✓ Scholar免验证通过: 4Sarina-9544a384e9
-2026-12-19 17:56:36,728 - INFO - ✓ Scholar免验证通过: 阿联酋_121911123
-2026-12-19 17:56:38,682 - INFO - ✓ Scholar免验证通过: 4FreeIran-ee37c8b066
-2026-12-19 17:56:38,996 - INFO - ✓ Scholar免验证通过: 美国 766
-2026-12-19 17:56:40,458 - INFO - ✓ Scholar免验证通过: 4Mohsen-8bbb320d02
-2026-12-19 17:56:40,475 - INFO - ✓ Scholar免验证通过: @OutlineReleasedKey
-2026-12-19 17:56:55,457 - INFO - ✓ Scholar免验证通过: 4Nika-bf74aae510
-2026-12-19 17:56:57,059 - INFO - ✓ Scholar免验证通过: 4Jadi-d3e43bf976
-2026-12-19 17:56:57,064 - INFO - ✓ 阶段2完成: 26 个节点通过学术验证
-2026-12-19 17:56:57,065 - INFO - 生成 Clash 配置: 26 节点 → sub_scholar.yaml
-2026-12-19 17:56:57,071 - INFO - ✓ 已写入: sub_scholar.yaml
-2026-12-19 17:56:57,071 - INFO - 生成 V2Ray Base64 订阅: 26 节点 → sub_v2ray_base64_scholar.txt
-2026-12-19 17:56:57,071 - INFO - ✓ 写入完成: sub_v2ray_base64_scholar.txt | 明文: sub_v2ray_base64_scholar_plain.txt (26 个节点)
-2026-12-19 17:56:57,071 - INFO - 
-全部流程完成！Scholar纯净节点数量: 26
-2026-12-19 17:56:57,071 - INFO -   Clash配置: sub_scholar.yaml
-2026-12-19 17:56:57,071 - INFO -   V2Ray Base64: sub_v2ray_base64_scholar.txt
+2026-12-20 03:41:29,339 - INFO - [阶段2/3] Google Scholar 学术访问验证 (39 个节点)
+2026-12-20 03:41:29,339 - INFO - ============================================================
+2026-12-20 03:41:31,721 - INFO - ✓ Scholar免验证通过: 4Mohsen-a1c78a4de2
+2026-12-20 03:41:32,235 - INFO - ✓ Scholar免验证通过: AE 🇦🇪 | @Raydikalx | F24FF6
+2026-12-20 03:41:32,570 - INFO - ✓ Scholar免验证通过: @OutlineReleasedKey #3
+2026-12-20 03:41:32,652 - INFO - ✓ Scholar免验证通过: KR 🇰🇷 | @Raydikalx | A88C94
+2026-12-20 03:41:32,702 - INFO - ✓ Scholar免验证通过: 4Mohsen-153aa9e19d
+2026-12-20 03:41:34,182 - INFO - ✓ Scholar免验证通过: 阿联酋_122002127
+2026-12-20 03:41:34,470 - INFO - ✓ Scholar免验证通过: 4FreeIran-cd39efcc94
+2026-12-20 03:41:35,862 - INFO - ✓ Scholar免验证通过: 🇱🇰[www.v2nodes.com] vless-LK-7...
+2026-12-20 03:41:35,899 - INFO - ✓ Scholar免验证通过: 比利时_122002011
+2026-12-20 03:41:36,361 - INFO - ✓ Scholar免验证通过: 4FreeIran-b6eef6c6c8
+2026-12-20 03:41:37,024 - INFO - ✓ Scholar免验证通过: 4FreeIran-cf6ac1b20a
+2026-12-20 03:41:38,317 - INFO - ✓ Scholar免验证通过: 4FreeIran-87fa45f8a4
+2026-12-20 03:41:39,029 - INFO - ✓ Scholar免验证通过: 4FreeIran-ee37c8b066
+2026-12-20 03:41:39,849 - INFO - ✓ Scholar免验证通过: @VPsave
+2026-12-20 03:41:40,689 - INFO - ✓ Scholar免验证通过: @OutlineReleasedKey
+2026-12-20 03:41:40,968 - INFO - ✓ Scholar免验证通过: 4Mohsen-30302633ac
+2026-12-20 03:41:41,024 - INFO - ✓ Scholar免验证通过: SG 🇸🇬 | @Raydikalx | 562461
+2026-12-20 03:41:41,202 - INFO - ✓ Scholar免验证通过: 🇸🇬SG_35|135KB/s|M003-260806 [3b5d9214c9f8]
+2026-12-20 03:41:43,021 - INFO - ✓ Scholar免验证通过: TW 🇹🇼 | @Raydikalx | 9AB371
+2026-12-20 03:41:45,232 - INFO - ✓ Scholar免验证通过: JP 🇯🇵 | @Raydikalx | A55DDC
+2026-12-20 03:41:46,356 - INFO - ✓ Scholar免验证通过: 4Jadi-dbd538e5d7
+2026-12-20 03:41:47,995 - INFO - ✓ Scholar免验证通过: HK 🇭🇰 | @Raydikalx | 9A5B31
+2026-12-20 03:41:50,811 - INFO - ✓ Scholar免验证通过: 4Mohsen-a2975e3fc9
+2026-12-20 03:41:54,261 - INFO - ✓ Scholar免验证通过: US 🇺🇸 | @Raydikalx | 87EB1B
+2026-12-20 03:42:03,020 - INFO - ✓ Scholar免验证通过: 4Kian-b18d836e54
+2026-12-20 03:42:17,037 - INFO - ✓ 阶段2完成: 25 个节点通过学术验证
+2026-12-20 03:42:17,037 - INFO - 生成 Clash 配置: 25 节点 → sub_scholar.yaml
+2026-12-20 03:42:17,047 - INFO - ✓ 已写入: sub_scholar.yaml
+2026-12-20 03:42:17,047 - INFO - 生成 V2Ray Base64 订阅: 25 节点 → sub_v2ray_base64_scholar.txt
+2026-12-20 03:42:17,048 - INFO - ✓ 写入完成: sub_v2ray_base64_scholar.txt | 明文: sub_v2ray_base64_scholar_plain.txt (25 个节点)
+2026-12-20 03:42:17,048 - INFO - 
+全部流程完成！Scholar纯净节点数量: 25
+2026-12-20 03:42:17,048 - INFO -   Clash配置: sub_scholar.yaml
+2026-12-20 03:42:17,048 - INFO -   V2Ray Base64: sub_v2ray_base64_scholar.txt
